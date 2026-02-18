@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>photo Gallery</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <input type="radio" name="filter" id="all" checked hidden>
+        <input type="radio" name="filter" id="nature" hidden>
+        <input type="radio" name="filter" id="animals" hidden>
+        <input type="radio" name="filter" id="cars" hidden>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Categories</h2>
+            <label for="all">All</label>
+            <label for="nature">Nature</label>
+            <label for="animals">Animals</label>
+            <label for="cars">Cars</label>
+        </aside>
+
+        <!-- Gallery -->
+        <main class="gallery">
+            <div class="gallery-item nature">
+                <img alt="Mountain Lake" src="https://tse1.mm.bing.net/th/id/OIP.kPCf4hvWLSANTuXhL8lauwHaEo?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Mountain Lake</p>
+            </div>
+            <div class="gallery-item nature">
+                <img alt="Green forest" src="https://tse2.mm.bing.net/th/id/OIP.EF4B--HvcGS-9haBv-LCpAHaEK?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Green Forest</p>
+            </div>
+            <div class="gallery-item nature">
+                <img alt="Sunset hills" src="https://tse3.mm.bing.net/th/id/OIP.z4ZLCETriQgaV2bxzrZP4AHaE5?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Sunset Hills</p>
+            </div>
+            <div class="gallery-item animals">
+                <img alt="Wild Lion" src="https://tse3.mm.bing.net/th/id/OIP.y6MXl1TwB-x2bZFfTsh7MAHaEK?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Wild Lion</p>
+            </div>
+            <div class="gallery-item animals">
+                <img alt="Cute Dog" src="https://tse2.mm.bing.net/th/id/OIP.oh5w-VwO-Vz_GV74fOompQHaFj?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Cute Dog</p>
+            </div>
+            <div class="gallery-item animals">
+                <img alt="Flying Bird" src="https://tse4.mm.bing.net/th/id/OIP.fxEEHlNMFdk3BBwngQkawgHaEo?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Flying Bird</p>
+            </div>
+            <div class="gallery-item cars">
+                <img alt="Sports Car" src="https://th.bing.com/th/id/R.18c8512f995120360918fd6f6f06f27b?rik=WmScrUPJM4Rqfw&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2fd%2f9%2f1%2f1044404-full-hd-sports-car-wallpaper-1920x1080-htc.jpg&ehk=siz0G1bYUUHFlzzCG62EBqE3q0HmxuDdFjyQhHX16GM%3d&risl=&pid=ImgRaw&r=0">
+                <p class="caption">Sports Car</p>
+            </div>
+
+            <div class="gallery-item cars">
+                <img alt="Luxury Sedan" src="https://tse4.mm.bing.net/th/id/OIP.7IJnUfq8QDh2uTpGOUDeEAHaEK?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Luxury Sedan</p>
+            </div>
+            <div class="gallery-item cars">
+                <img alt="classic car" src="https://tse1.explicit.bing.net/th/id/OIP.e5k1UCfhAXP5K1F94KG4wwHaEK?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Classic Car</p>
+            </div>
+
+            <div class="gallery-item nature">
+                <img alt="waterfall" src="https://th.bing.com/th/id/OIP.IugR_5yEN0rFQxWkJfihEgHaF7?o=7&cb=defcache2&rm=3&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Waterfall</p>
+            </div>
+            <div class="gallery-item animals">
+                <img alt="Tiger" src="https://th.bing.com/th/id/R.d8fa11948684350e3b5fc1103fef05d5?rik=jECamsYEkzpS%2bA&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fUBWCF1e.jpg&ehk=asYXyPkFIdDylOyPr5smG0PMC7vMKFbSL%2fYL%2fl6YvQY%3d&risl=&pid=ImgRaw&r=0">
+                <p class="caption">Tiger</p>
+            </div>
+            <div class="gallery-item cars">
+                <img alt="electric car" src="https://tse1.explicit.bing.net/th/id/OIP.PczjKoZnG4OodRFlt2nn5wHaEK?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p class="caption">Electric Car</p>
+            </div>
+            <div class="lightbox" id="lightbox">
+                <span class="close">&times;</span>
+                <img alt="" src="" class="lightbox-content" id="lightbox-img">
+                <div id="lightbox-caption"></div>
+            </div>
+        </main>
+    </div>
+
+    <script defer src="index.js"></script>
+</body>
+
+</html>
